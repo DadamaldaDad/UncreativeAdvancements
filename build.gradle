@@ -14,7 +14,7 @@ loom {
     splitEnvironmentSourceSets()
 
     mods {
-        "uncreative_recipe_book" {
+        "uncreative_advancements" {
             sourceSet sourceSets.main
             sourceSet sourceSets.client
         }

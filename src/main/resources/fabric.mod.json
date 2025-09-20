@@ -1,23 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "uncreative_recipe_book",
+  "id": "uncreative_advancements",
   "version": "${version}",
-  "name": "Uncreative Recipe Book",
-  "description": "Prevents unlocking recipes in creative mode",
+  "name": "Uncreative Advancements",
+  "description": "Prevents unlocking advancements and recipes in creative mode",
   "authors": [
-    "Dadamalda"
+    "Dadamalda",
+    "u/thegokucarrot (idea)"
   ],
   "contact": {},
   "license": "MIT",
-  "icon": "assets/uncreative_recipe_book/icon.png",
+  "icon": "assets/uncreative_advancements/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "net.dadamalda.uncreative_recipe_book.Uncreative_recipe_book"
+      "net.dadamalda.uncreative_advancements.Uncreative_advancements"
     ]
   },
   "mixins": [
-    "uncreative_recipe_book.mixins.json"
+    "uncreative_advancements.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",

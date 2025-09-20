@@ -1,4 +1,4 @@
-package net.dadamalda.uncreative_recipe_book.mixin;
+package net.dadamalda.uncreative_advancements.mixin;
 
 import net.minecraft.advancement.Advancement;
 import net.minecraft.advancement.PlayerAdvancementTracker;
